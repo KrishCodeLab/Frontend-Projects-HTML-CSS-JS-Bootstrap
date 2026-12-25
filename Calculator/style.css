@@ -9,16 +9,17 @@ body{
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(45deg,black,gray);
+  background: linear-gradient(45deg,black,rgb(63, 60, 60));
   height: 100vh;
   width: 100%;
 }
 
 body .calculator{
-  border:2px solid white;
-  height: 50%;
-  width: 50%;
+  
+  height: 60%;
+  width: 30%;
   padding: 10px;
+  box-shadow: 8px 8px 15px rgba(255,255,255,0.2);
 }
 
 body .calculator input{
@@ -28,7 +29,12 @@ body .calculator input{
   padding: 1rem;
   border:none;
   outline:none;
+  cursor: pointer;
   font-size: 1.5rem;
+  color:white;
+  font-weight: bold;
+  font-size: 2rem;
+  background: transparent;
 }
 
 body .calculator div{
@@ -37,16 +43,24 @@ body .calculator div{
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-evenly;
   /* border:2px solid red; */
 }
 
 body .calculator div button{
-  height: 90%;
-  width: 23%;
-  background-color: white;
+  height: 60px;
+  width: 60px;
+  background: transparent;
   border:none;
   outline:none;
-  font-size: 1.5rem;
-  
+  border-radius: 50%;
+  box-shadow: -8px -8px 15px rgba(255,255,255,0.1);
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  color:white;
+}
+
+body .calculator div .operator{
+  color:yellowgreen;
 }
