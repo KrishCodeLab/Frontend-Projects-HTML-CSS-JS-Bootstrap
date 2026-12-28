@@ -47,4 +47,43 @@ header nav form button{
   border: none;
   outline: none;
 }
+main{
+  height: 85vh;
+  width: 100%;
+  
+}
+main .main-img-content{
+  height: 60%;
+  border: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+}
 
+main .main-img-content .main-img{
+  height: 65%;
+  width: 20%;
+}
+
+main .city-weather-info{
+    height: 20%;
+  border: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  /* flex-direction: column; */
+}
+
+main .city-weather-info .humidity{
+  width: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+main .city-weather-info .wind-speed{
+  width: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
